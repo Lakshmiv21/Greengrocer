@@ -1,14 +1,20 @@
-import './style.css';
-import React from 'react';
-import ReactDOM from 'react-dom/client';
-
-function App() {
-  return (
-    <div>
-      <h1>Welcome to GreenGrocer 🥬</h1>
-      <p>Fresh groceries delivered to your home!</p>
-    </div>
-  );
+{
+  "name": "greengrocer",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.5"
+  }
 }
-
-ReactDOM.createRoot(document.getElementById('root')).render(<App />);
